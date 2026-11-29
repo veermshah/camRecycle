@@ -1,23 +1,25 @@
-# Waste app with Streamlit
+# camRecycle
 
-## General info
+A Streamlit app built at HackUTA 2023 that tells you whether a piece of waste is recyclable. You give it a photo and a Keras image classifier (`waste_model.h5`) labels it as recyclable or organic waste.
 
-### Project includes:
-- script to build Streamlit application - **final_app.py**
-- requirements - requirements.txt.
+The sidebar has four pages:
 
-### Technologies
-Project is created with:
+- **Sample Data** runs the model on a bundled example image
+- **Upload an Image** classifies a photo from your computer
+- **Take a Photo** grabs a frame from your webcam with OpenCV and classifies it
+- **Matching** captures a webcam photo
 
-libraries: streamlit, tensorflow, openCV
+## Built with
 
-**Running the app:**
+- Streamlit for the interface
+- TensorFlow / Keras for the classifier
+- OpenCV and Pillow for images and the webcam
 
-To run this app install locally packages: 
+## Run it
+
+The dependencies are pinned to 2021-era versions (TensorFlow 2.5), so use Python 3.8 or 3.9.
+
 ```
 pip install -r requirements.txt
-```
-Next download the project files to your system, then go to the folder/directory where these files reside and run the script:
-```
 streamlit run final_app.py
 ```
